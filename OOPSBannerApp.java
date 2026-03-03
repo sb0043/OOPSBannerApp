@@ -1,27 +1,54 @@
+
+
 /**
-* OOPSBannerApp UC4 - String Array and Loop
- * This version stores the banner lines in a String array 
- * and uses an enhanced for-loop to print them, reducing repetitive code.
- *
- * @author Developer
- * @version 4.0
+ * @author [B.SATHVIK]
+ * @version 6.0
  */
 public class OOPSBannerApp {
-    public static void main(String[] args) {
-
-        String[] banner = new String[7];
-
-        banner[0] = String.join(" ", "  *****  ", "  *****  ", " ******  ", "  *****  ");
-        banner[1] = String.join(" ", " *     * ", " *     * ", " *     * ", " *     * ");
-        banner[2] = String.join(" ", " *     * ", " *     * ", " *     * ", " *       ");
-        banner[3] = String.join(" ", " *     * ", " *     * ", " ******  ", "  *****  ");
-        banner[4] = String.join(" ", " *     * ", " *     * ", " *       ", "       * ");
-        banner[5] = String.join(" ", " *     * ", " *     * ", " *       ", " *     * ");
-        banner[6] = String.join(" ", "  *****  ", "  *****  ", " *       ", "  *****  ");
-
-        // Step 3: Use enhanced for-loop to print
-        for (String line : banner) {
-            System.out.println(line);
-        }
+    public static String[] getOPattern(){
+        return new String[]{
+            "   ***   ",
+            "**     **",
+            "**     **",
+            "**     **",
+            "   ***   ",
+        };
     }
+    public static String[] getO2Pattern(){
+        return new String[]{
+            "   ***   ",
+            "**     **",
+            "**     **",
+            "**     **",
+            "   ***   ",
+        };
+    }
+    public static String[] getPPattern(){
+        return new String[]{
+            "******",
+            "**    *",
+            "*     * ",
+            "****** ",
+            "**      ",
+            "**      ",
+        };
+    }  
+    public static String[] getSPattern(){
+        return new String[]{
+            "   ***** ",
+            " **      ",
+            "  *****   ",
+            "       ** ",
+            "  *****   ",
+        };
+    }
+    public static void main(String[] args) {
+        String[] oPattern = getOPattern();
+        String[] o2Pattern = getO2Pattern();
+        String[] pPattern = getPPattern();
+        String[] sPattern = getSPattern();
+        for (int i = 0; i < oPattern.length; i++) {
+            System.out.println(oPattern[i] + " " + o2Pattern[i] + " " +  pPattern[i] + " " + sPattern[i]);
+        }
+   };
 }
